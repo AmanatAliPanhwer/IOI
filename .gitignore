@@ -1,0 +1,54 @@
+# Compiled binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+*.class
+a.out
+
+# Common build directories
+build/
+bin/
+cmake-build-*/
+Debug/
+Release/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Temporary input/output and local test files
+input.txt
+output.txt
+*.in
+*.ans
+*.tmp
+*.temp
+
+# Editor and IDE settings
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Python artifacts (if used for helper scripts)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
