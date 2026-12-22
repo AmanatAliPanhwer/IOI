@@ -10,18 +10,18 @@
 
 Build implementation fluency before progressing into advanced algorithms.
 
-- [ ] Input and output
-- [ ] Variables and data types
-- [ ] Operators and expressions
-- [ ] Conditional statements
-- [ ] Loops
-- [ ] Functions
-- [ ] Function parameters and return values
-- [ ] References and pointers
-- [ ] Arrays
-- [ ] Vectors
-- [ ] Strings
-- [ ] Pairs and tuples
+- [x] Input and output
+- [x] Variables and data types
+- [x] Operators and expressions
+- [x] Conditional statements
+- [x] Loops
+- [x] Functions
+- [x] Function parameters and return values
+- [x] References and pointers
+- [x] Arrays
+- [x] Vectors
+- [x] Strings
+- [x] Pairs and tuples
 - [ ] Multidimensional arrays
 - [ ] Structures and custom data types
 - [ ] Standard Template Library (STL)
