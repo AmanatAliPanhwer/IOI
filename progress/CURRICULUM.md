@@ -24,9 +24,9 @@ Build implementation fluency before progressing into advanced algorithms.
 - [x] Pairs and tuples
 - [ ] Multidimensional arrays
 - [ ] Structures and custom data types
-- [ ] Standard Template Library (STL)
+- [x] Standard Template Library (STL)
 - [ ] Iterators
-- [ ] Sorting and custom comparators
+- [x] Sorting and custom comparators
 - [ ] Lambda functions
 - [ ] Basic debugging
 - [ ] Time and space complexity
