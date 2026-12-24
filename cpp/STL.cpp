@@ -8,13 +8,14 @@ vector<int> getUniqueSorted(vector<int> v) {
 }
 
 void solve() {
-    vector<int> v = {10, 20, 30, 40, 50, 60};
+    vector<int> v = {5, 2, 5, 3, 2, 8, 3};
 
-    auto a = v.begin() + 1;
-    auto b = v.end() - 2;
+    cout << v.size() << endl;
+    v = getUniqueSorted(v);
+    cout << v.size() << endl;
+    for (int i : v) cout << i << " ";
+    cout << endl;
 
-    cout << *a << " " << *b << endl;
-    cout << b - a << endl;
 }
 
 int main() {
