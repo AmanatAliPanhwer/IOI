@@ -25,11 +25,11 @@ Build implementation fluency before progressing into advanced algorithms.
 - [ ] Multidimensional arrays
 - [ ] Structures and custom data types
 - [x] Standard Template Library (STL)
-- [ ] Iterators
+- [x] Iterators
 - [x] Sorting and custom comparators
-- [ ] Lambda functions
-- [ ] Basic debugging
-- [ ] Time and space complexity
+- [x] Lambda functions
+- [x] Basic debugging
+- [x] Time and space complexity
 
 ## 2. Basic Problem Solving
 
